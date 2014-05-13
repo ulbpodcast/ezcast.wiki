@@ -1,1 +1,1 @@
-Welcome to the ezcast wiki!
+Welcome to the EZcast wiki!
