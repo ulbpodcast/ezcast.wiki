@@ -32,6 +32,7 @@ Array
 If FreeType Support is set to 0, you have to install lib_freetype and enable it for PHP.
 
 If you receive the following output, you have to enable GD module for PHP
+
 `PHP Fatal error:  Call to undefined function gd_infod() in Command line code on line 1`
 
 ### Installing lib_freetype
