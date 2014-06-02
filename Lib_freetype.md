@@ -1,6 +1,7 @@
 ### Usage of lib_freetype
 
 Lib_freetype is used by ezrenderer/lib_gd.php to create a titling image for the videos.
+More specifically, it is the function `imagettfbbox(...)` that uses lib_freetype to prepare a well sized box for title.
 You have to enable lib_freetype for the GD module of php. 
 
 ### Verification for lib_freetype
@@ -33,7 +34,7 @@ If FreeType Support is set to 0, you have to install lib_freetype and enable it 
 
 If you receive the following output, you have to enable GD module for PHP
 
-`PHP Fatal error:  Call to undefined function gd_infod() in Command line code on line 1`
+`PHP Fatal error:  Call to undefined function gd_info() in Command line code on line 1`
 
 ### Installing lib_freetype
 
