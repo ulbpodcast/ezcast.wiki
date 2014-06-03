@@ -1,6 +1,6 @@
 * [Welcome to EZcast](https://github.com/ulbpodcast/ezcast/wiki)
-* Download EZcast
-* EZcast Core Technologies
-* EZcast installation guide
-* EZcast Developers guide
-* EZcast users guide
+* [Download EZcast](https://github.com/ulbpodcast/ezcast/wiki/Download-EZcast)
+* [EZcast Core Technologies](https://github.com/ulbpodcast/ezcast/wiki/EZcast-Core-Technologies)
+* [EZcast installation guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-installation-guide)
+* [EZcast Developers guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-developers-guide)
+* [EZcast users guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-users-guide)
