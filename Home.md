@@ -5,7 +5,7 @@ EZcast - _pronounce 'EasyCast'_ - is a web application that allows **lecturers o
 The web application has to be [installed](https://github.com/ulbpodcast/ezcast/wiki/EZcast-installation-guide) by the institution on a server (it's a one-time operation), allowing the lecturers and teachers to **record and submit media files** easily from their favorite **web browser** without any installation. 
 The targeted audience will then be able to access the movies through a rich media player called **EZplayer**, in their web browser.
 
-EZcast is divided in **5 distinct parts**, which are described here below. It contains **4 different web interfaces**, each designed for specific roles. The EZcast solution is distributed under **2 git repositories** ([EZrecorder](https://github.com/ulbpodcast/ezrecorder) and [EZcast](https://github.com/ulbpodcast/ezcast)) for easy management.
+EZcast is divided in **5 distinct parts**, which are described [here below](https://github.com/ulbpodcast/ezcast/wiki#ezcast-in-5-entities-). It contains **4 different web interfaces**, each designed for specific roles. The EZcast solution is distributed under **2 git repositories** ([EZrecorder](https://github.com/ulbpodcast/ezrecorder) and [EZcast](https://github.com/ulbpodcast/ezcast)) for easy management.
 
 The key word of this project is "**Easy**" ! Since the beginning, we wanted a product that would be easy to use, but also easy to develop and to install. 
 
