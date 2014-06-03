@@ -10,6 +10,7 @@ This page is an **index** for the wiki
 - [Free Type](https://github.com/ulbpodcast/ezcast/wiki/Lib_freetype)
 
 ### Settings
+- [SSH key sharing](https://github.com/ulbpodcast/ezcast/wiki/SSH-public-key-authentication)
 - [UTF8 Charset for Apache](https://github.com/ulbpodcast/ezcast/wiki/UTF8-Charset)
 
 ## Faq
