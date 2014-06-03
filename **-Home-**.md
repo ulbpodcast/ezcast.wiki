@@ -14,4 +14,4 @@ This page is an **index** for the wiki
 
 ## Faq
 
-- [I have display problems with accents, how can I fix it ?](https://github.com/ulbpodcast/ezcast/wiki/UTF8-Charset#how-to-set-the-default-charset-for-apache-)
+- [I have display problem with accents, how can I fix it ?](https://github.com/ulbpodcast/ezcast/wiki/UTF8-Charset#how-to-set-the-default-charset-for-apache-)
