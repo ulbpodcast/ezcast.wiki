@@ -8,3 +8,10 @@ This page is an **index** for the wiki
 
 ### Dependences
 - [Free Type](https://github.com/ulbpodcast/ezcast/wiki/Lib_freetype)
+
+### Settings
+- [UTF8 Charset for Apache](https://github.com/ulbpodcast/ezcast/wiki/UTF8-Charset)
+
+## Faq
+
+- [I have display problems with accents](https://github.com/ulbpodcast/ezcast/wiki/UTF8-Charset#how-to-set-the-default-charset-for-apache-)
