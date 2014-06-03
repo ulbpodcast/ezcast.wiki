@@ -1,5 +1,3 @@
-# Welcome to the EZcast wiki !
-
 This page is an **index** for the wiki
 
 ### Codecs
