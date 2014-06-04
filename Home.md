@@ -1,5 +1,12 @@
 # Welcome to the EZcast wiki!
 
+|Index|
+:------:
+|[Missions of EZcast](https://github.com/ulbpodcast/ezcast/wiki#missions-of-ezcast)|
+|[5 entities](https://github.com/ulbpodcast/ezcast/wiki#ezcast-in-5-entities-)|
+|[4 interfaces](https://github.com/ulbpodcast/ezcast/wiki#ezcast-in-4-web-interfaces)| 
+|[Actors of the institution](https://github.com/ulbpodcast/ezcast/wiki#actors)|
+
 EZcast - _pronounce 'EasyCast'_ - is a web application that allows **lecturers or teacher** to **share media contents** with an audience.
 
 The web application has to be [installed](https://github.com/ulbpodcast/ezcast/wiki/EZcast-installation-guide) by the institution on a server (it's a one-time operation), allowing the lecturers and teachers to **record and submit media files** easily from their favorite **web browser** without any installation. 
