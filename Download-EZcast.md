@@ -3,4 +3,4 @@
 Once you have downloaded EZcast, please read the [installation guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-installation-guide) for information about the installation and [users guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-users-guide) for getting started with EZcast.
 
 * Hardware Requirements
-* New features
+* New features and suggestions
