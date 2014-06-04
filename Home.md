@@ -18,17 +18,56 @@ The key word of this project is "**Easy**" ! Since the beginning, we wanted a pr
 
 ## EZcast in 5 entities !
 
-* EZrecorder: 
-* EZadmin : 
-* EZmanager : 
-* EZrenderer :
-* EZplayer : 
+* EZrecorder: Allows a user (lecturer / teacher) to record his courses in a classroom via his web browser
+* EZadmin : Allows an administrator to manage users, courses and classrooms for EZcast
+* EZmanager : Allows a user (lecturer / teacher) to manage his recordings and to submit video files from his own computer
+* EZrenderer : Handles the processing and re-encoding of the video
+* EZplayer : Allows a user (lecturer / student / targeted audience) to access the videos via their web browser
  
 ## EZscast in 4 web interfaces
 
-* EZrecorder:
-* EZadmin:
-* EZmanager:
-* EZplayer:
+### EZrecorder
 
+This web interface allows a user to launch an automated recording, handle the camera scenes and choose whether the recording should be private or public.
 
+_EZrecorder recording form_
+![EZrecorder recording form](http://ezcast.ulb.ac.be/screenshots/ezrecorder_form.png)
+
+_EZrecorder recording control_
+![EZrecorder main web interface](http://ezcast.ulb.ac.be/screenshots/ezrecorder.png)
+
+***
+### EZadmin
+
+This web interface allows an administrator to handle users, create courses and manage classrooms.
+
+_EZadmin web interface_
+![EZadmin web interface](http://ezcast.ulb.ac.be/screenshots/ezadmin.png)
+
+***
+### EZmanager
+
+This web interface allows a user (typically lecturer or teacher) to handle his albums and recordings, submit video files to the system and publish them with a specific audience.
+
+_EZmanager web interface_
+![EZmanager web interface](http://ezcast.ulb.ac.be/screenshots/ezmanager.png)
+
+***
+### EZplayer
+
+This web interface allows a user (lecturer or student) to interact with the videos. They can switch from camera to slide videos, annotate the videos, share them with other users, search for specific keywords, ...
+
+_EZplayer web interface_
+![EZplayer web interface](http://ezcast.ulb.ac.be/screenshots/ezplayer.png)
+
+## Actors
+
+The table below shows the relationship between the different actors of an institution and EZcast.
+
+Actor of the institution  | Description
+------------- | -------------
+IT Department  | [Install EZcast](https://github.com/ulbpodcast/ezcast/wiki/EZcast-installation-guide) on a server (one-time operation)
+IT Department | [Develop new features](https://github.com/ulbpodcast/ezcast/wiki/EZcast-developers-guide)
+EZcast administrators | Create users and courses in EZadmin
+Lecturers and teachers | Use EZcast via their web browser (no installation required)
+Students and global audience | Access EZplayer via their web browser (no installation required)
