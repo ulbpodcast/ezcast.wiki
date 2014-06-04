@@ -31,7 +31,7 @@ The key word of this project is "**Easy**" ! Since the beginning, we wanted a pr
 * EZrenderer : Handles the processing and re-encoding of the video
 * EZplayer : Allows a user (lecturer / student / targeted audience) to access the videos via their web browser
  
-## EZscast in 4 web interfaces
+## EZcast in 4 web interfaces
 
 ### EZrecorder
 
