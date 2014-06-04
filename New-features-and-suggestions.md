@@ -6,5 +6,5 @@ This page is aimed to archive achieved work, communicate current developments an
 
 ### Current developments:
 
-### Future features
+### Future features:
 
