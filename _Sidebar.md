@@ -3,4 +3,5 @@
 * [EZcast Core Technologies](https://github.com/ulbpodcast/ezcast/wiki/EZcast-Core-Technologies)
 * [EZcast installation guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-installation-guide)
 * [EZcast Developers guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-developers-guide)
+    * [Database](https://github.com/ulbpodcast/ezcast/wiki/EZcast-database)
 * [EZcast users guide](https://github.com/ulbpodcast/ezcast/wiki/EZcast-users-guide)
