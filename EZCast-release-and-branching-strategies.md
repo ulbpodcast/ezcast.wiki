@@ -5,29 +5,25 @@
 ### Branches
 
 *FEATURE(S)*  
-	Each new change (features, bugfixes, refactors, ...) must be commited into a new branch dedicated to the feature. These branches must start from `dev`.
+	Each new change (features, bugfixes, refactors, ...) must be commited into a new branch dedicated to the feature. These branches must start from `dev` branch.
 	Once the feature is complete, it can be merged back to the `dev` branch.
 	
 *DEV*  
-	Dev branch, new features must be merged on `dev`, which should be your usual working branch. Every new features should start from here.
-	La branche de devs en cours sur lasquelle se rassemblent toutes les nouvelles features. Pas de nouvelle feature ici, sauf si bugfix en un seul commit.
+	Dev branch, new features must be merged this branch. This should be your usual working branch, with every new features in a new branch starting from here.
 
 *STAGING*  
-	Staging branch, when preparing a release `dev` should be merged on `staging` to validate changes before merging on master.
+	Staging branch, when preparing a release, `dev` should be merged on `staging` to validate changes before merging on master.
 
 *MASTER*  
 	Production branch. Every changes here must be stable and ready to be applied on a production server.
 
-### New feature
-
-Every feature should have its own branch. You can switch branch without loosing your change using :  
-`git checkout -b your-new-branch`
-
 ### Quickbugfixes
 
-In case of quick fixes to apply to production:
-Commit the fix as a new feature on the dev branch.  
-To apply only this commit on the master branch, you can [Cherry-pick](http://think-like-a-git.net/sections/rebase-from-the-ground-up/cherry-picking-explained.html) the fix. 
+If you need to apply quick fixes to production (master branch):  
+
+- Commit the fix as a new feature on the dev branch.  
+- Switch back to master branch
+- [Cherry-pick](http://think-like-a-git.net/sections/rebase-from-the-ground-up/cherry-picking-explained.html) the fix commit to master. In some cases, you may have to resolve conflicts by hand.
 
 ## Releases and versioning
 
