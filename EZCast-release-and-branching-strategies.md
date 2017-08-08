@@ -1,5 +1,3 @@
-# EZCast release and branching strategies
-
 ## Branching strategy
 
 ### Branches
