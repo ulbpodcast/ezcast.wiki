@@ -41,7 +41,7 @@ EZcast use the classic semantic versioning in the format :
 Each new version is followed by a release on the GitHub system, with a changelog explaining the changes. A new release should be done with every changes on the master branch.
 ### Database versioning
 
-Database version is stored in the database. The php code also knows which database versions it's supposed to work on and will issue a warning upon connection on EZadmin if the versions missmatch.
+Database version is stored in the database. The php code also knows which database versions it's supposed to be working with and will issue a warning upon connection on EZadmin if the versions missmatch.
 
 Every databases changes should be stored in a script in the `sql_updates` folder at the root of the repository. Each patch is targeting specific database versions and will update the database structure and versions to a newer one.  
 (more details on the format are yet to define)
